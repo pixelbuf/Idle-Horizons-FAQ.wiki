@@ -13,7 +13,7 @@ In this game, **buffs** and **debuffs** play a crucial role in combat by modifyi
 
 2. **Exceptions – Charms**  
   - Some charms grant **X% amount of Armor/Resist shred** and are considered unique from each other.  
-  - **Each separate charm** roll with different shred values **will stack** independently with other sources (including other charms).
+  - **Each separate charm** roll with shred values **will stack** independently with other sources (including other charms).
 
 ---
 
